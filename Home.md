@@ -1,1 +1,1 @@
-Welcome to the ContorioMini wiki!
+ContorioMini это игра в терминале
