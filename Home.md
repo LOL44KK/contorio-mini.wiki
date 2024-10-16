@@ -8,4 +8,4 @@
 ```
 
 # Table of Contents
-- [Blocks](/blocks)
+- [Blocks](ContorioMini/wiki/blocks)
