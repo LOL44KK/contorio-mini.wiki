@@ -3,7 +3,7 @@
 |-----------------|---------------|
 | solar-panel     | 1 en/sec      |
 | solar-panel-MK2 | 2 en/sec      |
-| solar-panel-MK3 | 2 en/sec      |
+| solar-panel-MK3 | 4 en/sec      |
 
 ## Factory
 | name          | energy input | resources input | resources output |
