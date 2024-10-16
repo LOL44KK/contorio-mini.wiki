@@ -8,4 +8,4 @@
 ```
 
 # Table of Contents
-- [Blocks](ContorioMini/Blocks)
+- [Blocks](LOL44KK/ContorioMini/wiki/blocks)
