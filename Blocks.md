@@ -23,3 +23,8 @@
 |------------|--------------|---------------|
 | cryptor-RS | 1 en/sec     | 1 RS/sec      |
 | cryptor-PL | 1 en/sec     | 1 PL/sec      |
+
+## TransferBeacon
+| name            | energy input | max transferable count |
+|-----------------|--------------|------------------------|
+| transfer_beacon | 10 en/sec    | 10                     |
