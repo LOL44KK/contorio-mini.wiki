@@ -1,3 +1,4 @@
+# Characteristics
 ## Easy energy
 | name            | energy output |
 |-----------------|---------------|
