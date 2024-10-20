@@ -9,4 +9,4 @@
 
 # Table of Contents
 - [Blocks](https://github.com/LOL44KK/ContorioMini/wiki/Blocks)
-- [Modding]
+- [Modding](https://github.com/LOL44KK/ContorioMini/wiki/Modding)
